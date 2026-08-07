@@ -1,0 +1,5 @@
+streamlit
+firecrawl-py
+python-dotenv
+markdown 
+beautifulsoup4
